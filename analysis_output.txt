@@ -1,0 +1,6 @@
+Analyzing call_nudge_flutter...                                 
+
+  error - There's no constant named 'RINGING' in 'PhoneStateStatus' - lib\logic\foreground_handler.dart:43:44 - undefined_enum_constant
+  error - There's no constant named 'OFFHOOK' in 'PhoneStateStatus' - lib\logic\foreground_handler.dart:43:88 - undefined_enum_constant
+  error - The getter 'callLog' isn't defined for the type 'Permission' - lib\main.dart:62:18 - undefined_getter
+

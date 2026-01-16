@@ -1,0 +1,37 @@
+﻿Analyzing call_nudge_flutter...                                 
+
+  error - Target of URI doesn't exist: 'package:sound_mode/utils/enums.dart' - lib\logic\foreground_handler.dart:6:8 - uri_does_not_exist
+  error - 'CallHandler.onStart' ('void Function(DateTime, SendPort?)') isn't a valid override of 'TaskHandler.onStart' ('Future<void> Function(DateTime, TaskStarter)') - lib\logic\foreground_handler.dart:42:8 - invalid_override
+  error - Undefined class 'RingerModeStatus' - lib\logic\foreground_handler.dart:51:5 - undefined_class
+  error - Undefined name 'RingerModeStatus' - lib\logic\foreground_handler.dart:52:37 - undefined_identifier
+  error - Undefined name 'RingerModeStatus' - lib\logic\foreground_handler.dart:52:80 - undefined_identifier
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:77:9 - avoid_print
+  error - The named parameter 'header' isn't defined - lib\logic\foreground_handler.dart:85:7 - undefined_named_parameter
+  error - The method 'SystemWindowHeader' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:85:15 - undefined_method
+  error - The method 'SystemWindowText' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:86:16 - undefined_method
+  error - The method 'SystemWindowText' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:87:19 - undefined_method
+  error - The named parameter 'body' isn't defined - lib\logic\foreground_handler.dart:89:7 - undefined_named_parameter
+  error - The method 'SystemWindowBody' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:89:13 - undefined_method
+  error - The method 'SystemWindowRow' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:91:11 - undefined_method
+  error - The method 'SystemWindowColumn' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:93:15 - undefined_method
+  error - The method 'SystemWindowText' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:93:40 - undefined_method
+  error - The method 'SystemWindowColumn' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:94:15 - undefined_method
+  error - The method 'SystemWindowText' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:94:40 - undefined_method
+  error - The named parameter 'footer' isn't defined - lib\logic\foreground_handler.dart:99:7 - undefined_named_parameter
+  error - The method 'SystemWindowFooter' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:99:15 - undefined_method
+  error - The method 'SystemWindowButton' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:101:11 - undefined_method
+  error - The method 'SystemWindowText' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:101:36 - undefined_method
+  error - 'CallHandler.onRepeatEvent' ('void Function(DateTime, SendPort?)') isn't a valid override of 'TaskHandler.onRepeatEvent' ('void Function(DateTime)') - lib\logic\foreground_handler.dart:108:8 - invalid_override
+  error - 'CallHandler.onDestroy' ('void Function(DateTime, SendPort?)') isn't a valid override of 'TaskHandler.onDestroy' ('Future<void> Function(DateTime, bool)') - lib\logic\foreground_handler.dart:111:8 - invalid_override
+   info - 'partialResults' is deprecated and shouldn't be used. Use SpeechListenOptions.partialResults instead - lib\logic\voice_assistant.dart:25:9 - deprecated_member_use
+  error - The method 'registerOnClickListener' isn't defined for the type 'SystemAlertWindow' - lib\main.dart:57:23 - undefined_method
+  error - Undefined name 'NotificationImportance' - lib\main.dart:89:28 - undefined_identifier
+  error - The named parameter 'iconData' isn't defined - lib\main.dart:91:9 - undefined_named_parameter
+  error - The name 'NotificationIconData' isn't a class - lib\main.dart:91:25 - creation_with_non_type
+  error - Undefined name 'ResourceType' - lib\main.dart:92:20 - undefined_identifier
+  error - Undefined name 'ResourcePrefix' - lib\main.dart:93:22 - undefined_identifier
+  error - The named parameter 'eventAction' is required, but there's no corresponding argument - lib\main.dart:98:36 - missing_required_argument
+  error - The named parameter 'interval' isn't defined - lib\main.dart:99:9 - undefined_named_parameter
+  error - The named parameter 'isOnceEvent' isn't defined - lib\main.dart:100:9 - undefined_named_parameter
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+

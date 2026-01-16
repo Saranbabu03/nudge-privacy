@@ -1,0 +1,14 @@
+﻿Analyzing call_nudge_flutter...                                 
+
+  error - Undefined name 'RingerModeStatus' - lib\logic\foreground_handler.dart:50:37 - undefined_identifier
+  error - Undefined name 'RingerModeStatus' - lib\logic\foreground_handler.dart:50:80 - undefined_identifier
+  error - The named parameter 'margin' isn't defined - lib\logic\foreground_handler.dart:80:7 - undefined_named_parameter
+  error - The method 'SystemWindowMargin' isn't defined for the type 'CallHandler' - lib\logic\foreground_handler.dart:80:15 - undefined_method
+  error - The constructor being called isn't a const constructor - lib\logic\voice_assistant.dart:25:24 - const_with_non_const
+  error - The method 'withBackgroundEventListener' isn't defined for the type 'SystemAlertWindow' - lib\main.dart:57:23 - undefined_method
+  error - Undefined name 'NotificationImportance' - lib\main.dart:82:28 - undefined_identifier
+  error - The named parameter 'notificationIcon' isn't defined - lib\main.dart:84:9 - undefined_named_parameter
+  error - The name 'NotificationIconData' isn't a class - lib\main.dart:84:33 - creation_with_non_type
+  error - Undefined name 'ResourceType' - lib\main.dart:85:20 - undefined_identifier
+  error - Undefined name 'ResourcePrefix' - lib\main.dart:86:22 - undefined_identifier
+

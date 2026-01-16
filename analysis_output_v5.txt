@@ -1,0 +1,10 @@
+Analyzing call_nudge_flutter...                                 
+
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:42:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:44:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:47:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:51:9 - avoid_print
+  error - Undefined name 'PhoneState' - lib\main.dart:61:5 - undefined_identifier
+   info - Don't invoke 'print' in production code - lib\main.dart:62:7 - avoid_print
+  error - The method 'VoiceAssistant' isn't defined for the type '_DashboardScreenState' - lib\main.dart:149:32 - undefined_method
+

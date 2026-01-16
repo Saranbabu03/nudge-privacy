@@ -1,0 +1,15 @@
+Analyzing call_nudge_flutter...                                 
+
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:14:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:43:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:45:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:48:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:52:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:65:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:67:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:74:9 - avoid_print
+  error - Undefined name 'SoundMode' - lib\main.dart:86:32 - undefined_identifier
+   info - Don't invoke 'print' in production code - lib\main.dart:115:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:124:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:211:21 - avoid_print
+

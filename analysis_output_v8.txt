@@ -1,0 +1,25 @@
+Analyzing call_nudge_flutter...                                 
+
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:14:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:43:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:45:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:48:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:52:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:16:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:23:5 - avoid_print
+warning - Dead code - lib\logic\voice_assistant.dart:26:41 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\logic\voice_assistant.dart:26:44 - dead_null_aware_expression
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:30:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:35:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:37:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:49:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:57:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:67:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:69:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:75:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:80:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:113:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:131:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:140:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:227:21 - avoid_print
+

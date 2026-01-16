@@ -1,0 +1,41 @@
+Analyzing call_nudge_flutter...                                 
+
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:14:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:43:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:45:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:48:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:52:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:14:37 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:15:35 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:20:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:31:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:37:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:39:29 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:40:31 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:48:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:53:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:68:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:75:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:81:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:67:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:69:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:75:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:80:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:94:5 - avoid_print
+warning - A value of type 'Null' can't be returned by the 'onError' handler because it must be assignable to 'FutureOr<RingerModeStatus>' - lib\main.dart:98:27 - invalid_return_type_for_catch_error
+warning - The receiver can't be null, so the null-aware operator '?.' is unnecessary - lib\main.dart:100:38 - invalid_null_aware_operator
+warning - The receiver can't be 'null' because of short-circuiting, so the null-aware operator '?.' can't be used - lib\main.dart:100:44 - invalid_null_aware_operator
+   info - Don't invoke 'print' in production code - lib\main.dart:101:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:106:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:110:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:115:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:120:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:127:17 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:140:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:144:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:149:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:167:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:172:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:181:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:268:21 - avoid_print
+

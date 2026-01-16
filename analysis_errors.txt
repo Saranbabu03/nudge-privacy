@@ -1,0 +1,56 @@
+﻿Analyzing call_nudge_flutter...                                 
+
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:13:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:63:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:13:37 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:14:35 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:33:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:47:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:53:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:55:29 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:56:31 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:66:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:73:30 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:88:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:95:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:101:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:41:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:62:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:201:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:217:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:223:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:260:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:268:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:340:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:341:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:342:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:348:7 - avoid_print
+  error - The named parameter 'uiLocalNotificationDateInterpretation' isn't defined - lib\main.dart:377:9 - undefined_named_parameter
+  error - The name 'UILocalNotificationDateInterpretation' is being referenced through the prefix 'fln', but it isn't defined in any of the libraries imported using that prefix - lib\main.dart:378:17 - undefined_prefixed_name
+   info - Don't invoke 'print' in production code - lib\main.dart:381:7 - avoid_print
+   info - Unnecessary braces in a string interpolation - lib\main.dart:381:59 - unnecessary_brace_in_string_interps
+   info - Don't invoke 'print' in production code - lib\main.dart:383:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:388:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:412:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:414:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:419:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:421:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:441:13 - avoid_print
+   info - Statements in an if should be enclosed in a block - lib\main.dart:533:9 - curly_braces_in_flow_control_structures
+
+flutter : 37 issues found. 
+(ran in 1.2s)
+At line:1 char:1
++ flutter analyze 2>&1 | 
+Out-File -FilePath 
+"analysis_errors.txt" -Enco 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo            
+  : NotSpecified    : (37 
+issues found.     (ran in 
+1.2s):Stri    ng) [], 
+RemoteExcep    tion
+    + FullyQualifiedErr    
+orId : NativeComman    dError
+ 

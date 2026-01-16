@@ -1,0 +1,39 @@
+Analyzing call_nudge_flutter...                                 
+
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:14:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:43:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:45:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:48:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\foreground_handler.dart:52:9 - avoid_print
+warning - The value of the field '_isListening' isn't used - lib\logic\voice_assistant.dart:10:8 - unused_field
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:15:37 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:16:35 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:21:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:25:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:27:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:33:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:35:29 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:36:31 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:44:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:50:13 - avoid_print
+  error - The named parameter 'cancelAtSilence' isn't defined - lib\logic\voice_assistant.dart:60:13 - undefined_named_parameter
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:68:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:75:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:78:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\voice_assistant.dart:84:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:67:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:69:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:75:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:80:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:94:5 - avoid_print
+  error - Undefined name 'RingerModeStatus' - lib\main.dart:98:26 - undefined_identifier
+   info - Don't invoke 'print' in production code - lib\main.dart:100:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:105:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:109:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:118:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:128:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:133:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:150:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:159:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:246:21 - avoid_print
+

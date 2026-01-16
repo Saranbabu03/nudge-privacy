@@ -1,0 +1,41 @@
+﻿
+  error - Target of 
+URI doesn't exist: 'p
+ackage:sound_mode/uti
+ls/ringer_mode_status
+.dart' - lib\logic\fo
+reground_handler.dart
+:5:8 - 
+uri_does_not_exist
+  error - Undefined 
+name 
+'RingerModeStatus' - 
+lib\logic\foreground_
+handler.dart:51:37 - 
+undefined_identifier
+  error - Undefined 
+name 
+'RingerModeStatus' - 
+lib\logic\foreground_
+handler.dart:51:80 - 
+undefined_identifier
+  error - The name 'N
+otificationIconData' 
+isn't a class - 
+lib\main.dart:100:33 
+- creation_with_non_t
+ype
+  error - Undefined 
+name 'ResourceType' 
+- 
+lib\main.dart:101:20 
+- 
+undefined_identifier
+  error - Undefined 
+name 
+'ResourcePrefix' - 
+lib\main.dart:102:22 
+- 
+undefined_identifier
+
+
